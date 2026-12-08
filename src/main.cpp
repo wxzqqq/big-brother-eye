@@ -323,7 +323,7 @@ static void ShowContextMenu(POINT pt) {
     HMENU hPresetMenu = CreatePopupMenu();
     HMENU hDensityMenu = CreatePopupMenu();
 
-    AppendMenuA(hPresetMenu, MF_STRING | (gApp.preset == 0 ? MF_CHECKED : 0), CMD_PRESET_0, "Classic Onto");
+    AppendMenuA(hPresetMenu, MF_STRING | (gApp.preset == 0 ? MF_CHECKED : 0), CMD_PRESET_0, "Classic");
     AppendMenuA(hPresetMenu, MF_STRING | (gApp.preset == 1 ? MF_CHECKED : 0), CMD_PRESET_1, "Crimson Overdrive");
     AppendMenuA(hPresetMenu, MF_STRING | (gApp.preset == 2 ? MF_CHECKED : 0), CMD_PRESET_2, "Cold Surveillance");
     AppendMenuA(hPresetMenu, MF_STRING | (gApp.preset == 3 ? MF_CHECKED : 0), CMD_PRESET_3, "Raw ASCII");

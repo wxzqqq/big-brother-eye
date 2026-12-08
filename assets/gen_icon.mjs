@@ -130,3 +130,4 @@ for (const img of images) {
 
 const outPath = path.join(__dirname, 'eye.ico');
 fs.writeFileSync(outPath, Buffer.concat([header, ...entries, ...payloads]));
+fs.writeFileSync(path.join(__dirname, 'logo.png'), makePngRgba(160));
